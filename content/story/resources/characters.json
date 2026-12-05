@@ -3,428 +3,510 @@
     "id": "xfg3qcn2",
     "type": "ch",
     "name": "鲸鱼小姐",
-    "src": "assets/art-upgrade/L01.webp",
+    "src": "assets/art-v26/L01.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐.webp",
+    "previousSourcePath": "assets/art-upgrade/L01.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L01.png",
     "productionArtId": "L01",
-    "modelRequested": "gpt-image-2.5-sunburst",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      456,
-      234
+      433,
+      257
     ]
   },
   "6i0w6nq5": {
     "id": "6i0w6nq5",
     "type": "ch",
     "name": "鲸鱼小姐_吊带裙",
-    "src": "assets/art-upgrade/L13.webp",
+    "src": "assets/art-v26/L13.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_吊带裙.webp",
+    "previousSourcePath": "assets/art-upgrade/L13.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L13.png",
     "productionArtId": "L13",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      450,
+      320
+    ]
   },
   "6xha9feh": {
     "id": "6xha9feh",
     "type": "ch",
     "name": "鲸鱼小姐_吊带裙害羞",
-    "src": "assets/art-upgrade/L15.webp",
+    "src": "assets/art-v26/L15.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_吊带裙害羞.webp",
+    "previousSourcePath": "assets/art-upgrade/L15.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L15.png",
     "productionArtId": "L15",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      436,
+      321
+    ]
   },
   "mp0q0cx2": {
     "id": "mp0q0cx2",
     "type": "ch",
     "name": "鲸鱼小姐_吊带裙得意",
-    "src": "assets/art-upgrade/L14.webp",
+    "src": "assets/art-v26/L14.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_吊带裙得意.webp",
+    "previousSourcePath": "assets/art-upgrade/L14.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L14.png",
     "productionArtId": "L14",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      442,
+      324
+    ]
   },
   "vjwh9nmj": {
     "id": "vjwh9nmj",
     "type": "ch",
     "name": "鲸鱼小姐_吊带裙生气",
-    "src": "assets/art-upgrade/L16.webp",
+    "src": "assets/art-v26/L16.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_吊带裙生气.webp",
+    "previousSourcePath": "assets/art-upgrade/L16.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L16.png",
     "productionArtId": "L16",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      433,
+      338
+    ]
   },
   "cbx03q1l": {
     "id": "cbx03q1l",
     "type": "ch",
     "name": "鲸鱼小姐_坏笑",
-    "src": "assets/art-upgrade/L04.webp",
+    "src": "assets/art-v26/L04.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_坏笑.webp",
+    "previousSourcePath": "assets/art-upgrade/L04.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L04.png",
     "productionArtId": "L04",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      415,
-      231
+      399,
+      279
     ]
   },
   "fz3yt5k8": {
     "id": "fz3yt5k8",
     "type": "ch",
     "name": "鲸鱼小姐_女仆装",
-    "src": "assets/art-upgrade/L21.webp",
+    "src": "assets/art-v26/L21.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_女仆装.webp",
+    "previousSourcePath": "assets/art-upgrade/L21.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L21.png",
     "productionArtId": "L21",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      428,
+      251
+    ]
   },
   "m6hj48ex": {
     "id": "m6hj48ex",
     "type": "ch",
     "name": "鲸鱼小姐_女仆装害羞",
-    "src": "assets/art-upgrade/L23.webp",
+    "src": "assets/art-v26/L23.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_女仆装害羞.webp",
+    "previousSourcePath": "assets/art-upgrade/L23.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L23.png",
     "productionArtId": "L23",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      424,
+      253
+    ]
   },
   "ff7robzo": {
     "id": "ff7robzo",
     "type": "ch",
     "name": "鲸鱼小姐_女仆装得意",
-    "src": "assets/art-upgrade/L22.webp",
+    "src": "assets/art-v26/L22.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_女仆装得意.webp",
+    "previousSourcePath": "assets/art-upgrade/L22.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L22.png",
     "productionArtId": "L22",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      437,
+      238
+    ]
   },
   "x013srmu": {
     "id": "x013srmu",
     "type": "ch",
     "name": "鲸鱼小姐_害羞",
-    "src": "assets/art-upgrade/L03.webp",
+    "src": "assets/art-v26/L03.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_害羞.webp",
+    "previousSourcePath": "assets/art-upgrade/L03.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L03.png",
     "productionArtId": "L03",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      464,
-      225
+      429,
+      262
     ]
   },
   "2qshq03j": {
     "id": "2qshq03j",
     "type": "ch",
     "name": "鲸鱼小姐_得意",
-    "src": "assets/art-upgrade/L02.webp",
+    "src": "assets/art-v26/L02.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_得意.webp",
+    "previousSourcePath": "assets/art-upgrade/L02.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L02.png",
     "productionArtId": "L02",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      452,
-      212
+      451,
+      264
     ]
   },
   "z869j1e3": {
     "id": "z869j1e3",
     "type": "ch",
     "name": "鲸鱼小姐_慌乱",
-    "src": "assets/art-upgrade/L06.webp",
+    "src": "assets/art-v26/L06.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_慌乱.webp",
+    "previousSourcePath": "assets/art-upgrade/L06.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L06.png",
     "productionArtId": "L06",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      441,
-      213
+      413,
+      313
     ]
   },
   "hfcyjlxm": {
     "id": "hfcyjlxm",
     "type": "ch",
     "name": "鲸鱼小姐_抱本子",
-    "src": "assets/art-upgrade/L08.webp",
+    "src": "assets/art-v26/L08.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_抱本子.webp",
+    "previousSourcePath": "assets/art-upgrade/L08.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L08.png",
     "productionArtId": "L08",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      454,
-      231
+      420,
+      269
     ]
   },
   "wrwcdezj": {
     "id": "wrwcdezj",
     "type": "ch",
     "name": "鲸鱼小姐_柔和",
-    "src": "assets/art-upgrade/L07.webp",
+    "src": "assets/art-v26/L07.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_柔和.webp",
+    "previousSourcePath": "assets/art-upgrade/L07.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L07.png",
     "productionArtId": "L07",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      460,
-      229
+      436,
+      259
     ]
   },
   "tp44t1rb": {
     "id": "tp44t1rb",
     "type": "ch",
     "name": "鲸鱼小姐_正装",
-    "src": "assets/art-upgrade/L31.webp",
+    "src": "assets/art-v26/L31.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_正装.webp",
+    "previousSourcePath": "assets/art-upgrade/L31.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L31.png",
     "productionArtId": "L31",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      418,
+      277
+    ]
   },
   "eqidiyyr": {
     "id": "eqidiyyr",
     "type": "ch",
     "name": "鲸鱼小姐_正装柔和",
-    "src": "assets/art-upgrade/L32.webp",
+    "src": "assets/art-v26/L32.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_正装柔和.webp",
+    "previousSourcePath": "assets/art-upgrade/L32.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L32.png",
     "productionArtId": "L32",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      406,
+      255
+    ]
   },
   "nvgbi1x6": {
     "id": "nvgbi1x6",
     "type": "ch",
     "name": "鲸鱼小姐_泳装",
-    "src": "assets/art-upgrade/L37.webp",
-    "w": 1264,
-    "h": 1536
+    "src": "assets/art-v26/L37.webp",
+    "w": 1024,
+    "h": 1536,
+    "previousSourcePath": "assets/art-upgrade/L37.webp",
+    "productionArtId": "L37",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      432,
+      315
+    ]
   },
   "jtp36q4e": {
     "id": "jtp36q4e",
     "type": "ch",
     "name": "鲸鱼小姐_泳装害羞",
-    "src": "assets/art-upgrade/L38.webp",
+    "src": "assets/art-v26/L38.webp",
     "w": 1024,
-    "h": 1536
+    "h": 1536,
+    "previousSourcePath": "assets/art-upgrade/L38.webp",
+    "productionArtId": "L38",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      432,
+      293
+    ]
   },
   "ylbq6xyk": {
     "id": "ylbq6xyk",
     "type": "ch",
     "name": "鲸鱼小姐_潜水",
-    "src": "assets/art-upgrade/L19.webp",
+    "src": "assets/art-v26/L19.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_潜水.webp",
+    "previousSourcePath": "assets/art-upgrade/L19.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L19.png",
     "productionArtId": "L19",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      393,
+      371
+    ]
   },
   "88v1dull": {
     "id": "88v1dull",
     "type": "ch",
     "name": "鲸鱼小姐_生气",
-    "src": "assets/art-upgrade/L05.webp",
+    "src": "assets/art-v26/L05.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_生气.webp",
+    "previousSourcePath": "assets/art-upgrade/L05.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L05.png",
     "productionArtId": "L05",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      458,
-      223
+      422,
+      261
     ]
   },
   "52119ew2": {
     "id": "52119ew2",
     "type": "ch",
     "name": "鲸鱼小姐_睡衣项链",
-    "src": "assets/art-upgrade/L28.webp",
+    "src": "assets/art-v26/L28.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_睡衣项链.webp",
+    "previousSourcePath": "assets/art-upgrade/L28.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L28.png",
     "productionArtId": "L28",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      437,
+      262
+    ]
   },
   "2z0mfu7o": {
     "id": "2z0mfu7o",
     "type": "ch",
     "name": "鲸鱼小姐_睡袍",
-    "src": "assets/art-upgrade/L24.webp",
+    "src": "assets/art-v26/L24.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_睡袍.webp",
+    "previousSourcePath": "assets/art-upgrade/L24.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L24.png",
     "productionArtId": "L24",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      431,
+      251
+    ]
   },
   "368tmc5i": {
     "id": "368tmc5i",
     "type": "ch",
     "name": "鲸鱼小姐_睡袍害羞",
-    "src": "assets/art-upgrade/L25.webp",
+    "src": "assets/art-v26/L25.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_睡袍害羞.webp",
+    "previousSourcePath": "assets/art-upgrade/L25.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L25.png",
     "productionArtId": "L25",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      420,
+      277
+    ]
   },
   "xtwug3dy": {
     "id": "xtwug3dy",
     "type": "ch",
     "name": "鲸鱼小姐_睡袍慌乱",
-    "src": "assets/art-upgrade/L26.webp",
+    "src": "assets/art-v26/L26.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_睡袍慌乱.webp",
+    "previousSourcePath": "assets/art-upgrade/L26.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L26.png",
     "productionArtId": "L26",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      426,
+      320
+    ]
   },
   "t4lmlnr9": {
     "id": "t4lmlnr9",
     "type": "ch",
     "name": "鲸鱼小姐_长裙",
-    "src": "assets/art-upgrade/L29.webp",
+    "src": "assets/art-v26/L29.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_长裙.webp",
+    "previousSourcePath": "assets/art-upgrade/L29.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L29.png",
     "productionArtId": "L29",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      439,
+      287
+    ]
   },
   "7fvck9ya": {
     "id": "7fvck9ya",
     "type": "ch",
     "name": "鲸鱼小姐_长裙项链",
-    "src": "assets/art-upgrade/L30.webp",
+    "src": "assets/art-v26/L30.webp",
     "w": 1024,
     "h": 1536,
-    "previousSourcePath": "assets/ch/鲸鱼小姐_长裙项链.webp",
+    "previousSourcePath": "assets/art-upgrade/L30.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/L30.png",
     "productionArtId": "L30",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      439,
+      317
+    ]
   },
   "art_upgrade_l09": {
     "id": "art_upgrade_l09",
     "name": "常服认真验收",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/L09.webp",
+    "src": "assets/art-v26/L09.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/L09.png",
     "productionArtId": "L09",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/L09.webp",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      453,
-      228
+      421,
+      283
     ]
   },
   "art_upgrade_l10": {
@@ -432,19 +514,19 @@
     "name": "常服受伤低落",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/L10.webp",
+    "src": "assets/art-v26/L10.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/L10.png",
     "productionArtId": "L10",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/L10.webp",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      459,
-      233
+      407,
+      292
     ]
   },
   "art_upgrade_l11": {
@@ -452,19 +534,19 @@
     "name": "常服救援后红眼",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/L11.webp",
+    "src": "assets/art-v26/L11.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/L11.png",
     "productionArtId": "L11",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/L11.webp",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      460,
-      232
+      436,
+      223
     ]
   },
   "art_upgrade_l12": {
@@ -472,19 +554,19 @@
     "name": "常服冷淡背侧身",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/L12.webp",
+    "src": "assets/art-v26/L12.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/L12.png",
     "productionArtId": "L12",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/L12.webp",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      334,
-      221
+      424,
+      238
     ]
   },
   "art_upgrade_l20": {
@@ -492,51 +574,59 @@
     "name": "水下悬浮看光",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/L20.webp",
+    "src": "assets/art-v26/L20.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/L20.png",
     "productionArtId": "L20",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/L20.webp",
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      423,
+      219
+    ]
   },
   "art_upgrade_l27": {
     "id": "art_upgrade_l27",
     "name": "鲸鱼睡衣无项链",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/L27.webp",
+    "src": "assets/art-v26/L27.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/L27.png",
     "productionArtId": "L27",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/L27.webp",
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      440,
+      286
+    ]
   },
   "art_upgrade_l33": {
     "id": "art_upgrade_l33",
     "name": "常服裹毯",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/L33.webp",
+    "src": "assets/art-v26/L33.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/L33.png",
     "productionArtId": "L33",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/L33.webp",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      464,
-      285
+      393,
+      524
     ]
   },
   "art_upgrade_l34": {
@@ -544,19 +634,19 @@
     "name": "礁石坐姿持本",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/L34.webp",
+    "src": "assets/art-v26/L34.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/L34.png",
     "productionArtId": "L34",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/L34.webp",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      452,
-      249
+      404,
+      368
     ]
   },
   "art_upgrade_l35": {
@@ -564,19 +654,19 @@
     "name": "营地夜谈·裹毯坐姿",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/L35.webp",
+    "src": "assets/art-v26/L35.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/L35.png",
     "productionArtId": "L35",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/L35.webp",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      457,
-      231
+      382,
+      435
     ]
   },
   "art_upgrade_l36": {
@@ -584,19 +674,19 @@
     "name": "女仆腰系男士外套",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/L36.webp",
+    "src": "assets/art-v26/L36.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/L36.png",
     "productionArtId": "L36",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/L36.webp",
     "character": "鲸鱼小姐",
     "actingEyes": [
-      457,
-      235
+      429,
+      253
     ]
   },
   "art_upgrade_o03": {
@@ -604,35 +694,39 @@
     "name": "常服薄外套",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/O03.webp",
+    "src": "assets/art-v26/O03.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/O03.png",
     "productionArtId": "O03",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/O03.webp",
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "actingEyes": [
+      457,
+      310
+    ]
   },
   "art_upgrade_p01": {
     "id": "art_upgrade_p01",
     "name": "鲸鱼小姐_常服抱臂监视",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P01.webp",
+    "src": "assets/art-v26/P01.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P01.png",
     "productionArtId": "P01",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P01.webp",
     "actingEyes": [
-      414,
-      221
+      408,
+      264
     ]
   },
   "art_upgrade_p02": {
@@ -640,19 +734,19 @@
     "name": "鲸鱼小姐_常服举高笔记本",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P02.webp",
+    "src": "assets/art-v26/P02.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P02.png",
     "productionArtId": "P02",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P02.webp",
     "actingEyes": [
-      450,
-      265
+      353,
+      326
     ]
   },
   "art_upgrade_p03": {
@@ -660,19 +754,19 @@
     "name": "鲸鱼小姐_裹毯夜谈怔住",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P03.webp",
+    "src": "assets/art-v26/P03.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P03.png",
     "productionArtId": "P03",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P03.webp",
     "actingEyes": [
-      461,
-      244
+      396,
+      393
     ]
   },
   "art_upgrade_p04": {
@@ -680,19 +774,19 @@
     "name": "鲸鱼小姐_裹毯夜谈受伤生气",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P04.webp",
+    "src": "assets/art-v26/P04.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P04.webp",
     "productionArtId": "P04",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P04.webp",
     "actingEyes": [
-      470,
-      274
+      404,
+      458
     ]
   },
   "art_upgrade_p05": {
@@ -700,19 +794,19 @@
     "name": "鲸鱼小姐_常服坐姿写诗",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P05.webp",
+    "src": "assets/art-v26/P05.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P05.png",
     "productionArtId": "P05",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P05.webp",
     "actingEyes": [
-      402,
-      376
+      391,
+      363
     ]
   },
   "art_upgrade_p06": {
@@ -720,19 +814,19 @@
     "name": "鲸鱼小姐_常服戒备中好奇",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P06.webp",
+    "src": "assets/art-v26/P06.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P06.png",
     "productionArtId": "P06",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P06.webp",
     "actingEyes": [
-      442,
-      212
+      414,
+      286
     ]
   },
   "art_upgrade_p07": {
@@ -740,19 +834,19 @@
     "name": "鲸鱼小姐_常服被冒犯后的冷怒",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P07.webp",
+    "src": "assets/art-v26/P07.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P07.png",
     "productionArtId": "P07",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P07.webp",
     "actingEyes": [
-      459,
-      227
+      419,
+      271
     ]
   },
   "art_upgrade_p08": {
@@ -760,19 +854,19 @@
     "name": "鲸鱼小姐_常服担心欲言又止",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P08.webp",
+    "src": "assets/art-v26/P08.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P08.png",
     "productionArtId": "P08",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P08.webp",
     "actingEyes": [
-      459,
-      233
+      405,
+      280
     ]
   },
   "art_upgrade_p09": {
@@ -780,19 +874,19 @@
     "name": "鲸鱼小姐_常服嘴硬回望",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P09.webp",
+    "src": "assets/art-v26/P09.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P09.png",
     "productionArtId": "P09",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P09.webp",
     "actingEyes": [
-      315,
-      221
+      414,
+      248
     ]
   },
   "art_upgrade_p10": {
@@ -800,19 +894,19 @@
     "name": "鲸鱼小姐_常服拿糍粑偷看",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P10.webp",
+    "src": "assets/art-v26/P10.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P10.png",
     "productionArtId": "P10",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P10.webp",
     "actingEyes": [
-      462,
-      229
+      407,
+      293
     ]
   },
   "art_upgrade_p11": {
@@ -820,19 +914,19 @@
     "name": "鲸鱼小姐_裹毯夜谈抱膝沉思",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P11.webp",
+    "src": "assets/art-v26/P11.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P11.png",
     "productionArtId": "P11",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P11.webp",
     "actingEyes": [
-      446,
-      299
+      391,
+      498
     ]
   },
   "art_upgrade_p12": {
@@ -840,19 +934,19 @@
     "name": "鲸鱼小姐_裹毯夜谈分毯",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P12.webp",
+    "src": "assets/art-v26/P12.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P12.png",
     "productionArtId": "P12",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P12.webp",
     "actingEyes": [
-      452,
-      233
+      431,
+      377
     ]
   },
   "art_upgrade_p13": {
@@ -860,19 +954,19 @@
     "name": "鲸鱼小姐_常服坐姿安静等待",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P13.webp",
+    "src": "assets/art-v26/P13.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P13.png",
     "productionArtId": "P13",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P13.webp",
     "actingEyes": [
-      452,
-      249
+      398,
+      341
     ]
   },
   "art_upgrade_p14": {
@@ -880,19 +974,19 @@
     "name": "鲸鱼小姐_常服翻开笔记本检查",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P14.webp",
+    "src": "assets/art-v26/P14.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P14.png",
     "productionArtId": "P14",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P14.webp",
     "actingEyes": [
-      466,
-      226
+      431,
+      265
     ]
   },
   "art_upgrade_p15": {
@@ -900,19 +994,19 @@
     "name": "鲸鱼小姐_常服坐姿害羞",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P15.webp",
+    "src": "assets/art-v26/P15.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P15.png",
     "productionArtId": "P15",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P15.webp",
     "actingEyes": [
-      452,
-      249
+      381,
+      357
     ]
   },
   "art_upgrade_p16": {
@@ -920,19 +1014,19 @@
     "name": "鲸鱼小姐_常服坐姿得意",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P16.webp",
+    "src": "assets/art-v26/P16.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P16.png",
     "productionArtId": "P16",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P16.webp",
     "actingEyes": [
-      452,
-      249
+      404,
+      371
     ]
   },
   "art_upgrade_p17": {
@@ -940,19 +1034,19 @@
     "name": "鲸鱼小姐_常服坐姿嗔怪",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P17.webp",
+    "src": "assets/art-v26/P17.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P17.png",
     "productionArtId": "P17",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P17.webp",
     "actingEyes": [
-      452,
-      249
+      385,
+      413
     ]
   },
   "art_upgrade_p18": {
@@ -960,19 +1054,19 @@
     "name": "鲸鱼小姐_常服坐姿无首饰",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/P18.webp",
+    "src": "assets/art-v26/P18.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/P18.png",
     "productionArtId": "P18",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "character": "鲸鱼小姐",
     "previousSourcePath": "assets/art-upgrade/P18.webp",
     "actingEyes": [
-      452,
-      249
+      411,
+      516
     ]
   },
   "art_upgrade_s01": {
@@ -980,38 +1074,48 @@
     "name": "鲸鱼小姐_坐姿结构母图·并膝",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/S01.webp",
+    "src": "assets/art-v26/S01.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/S01.png",
     "productionArtId": "S01",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/S01.webp",
+    "actingEyes": [
+      398,
+      340
+    ]
   },
   "art_upgrade_s02": {
     "id": "art_upgrade_s02",
     "name": "鲸鱼小姐_写诗跪坐结构母图",
     "type": "ch",
     "cg": false,
-    "src": "assets/art-upgrade/S02.webp",
+    "src": "assets/art-v26/S02.webp",
     "w": 1024,
     "h": 1536,
     "sourceMasterPath": "A素材库/art-upgrade/originals/S02.png",
     "productionArtId": "S02",
-    "modelRequested": "gpt-image-2.5-flare",
-    "modelReported": null,
-    "imageQualityReported": "medium",
-    "character": "鲸鱼小姐"
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/S02.webp",
+    "actingEyes": [
+      396,
+      524
+    ]
   },
   "art_action26_v01": {
     "id": "art_action26_v01",
     "type": "ch",
     "name": "鲸鱼小姐_V01_常服·端桂花酸梅汤",
-    "src": "assets/art-upgrade/action26/V01.webp",
-    "w": 1536,
-    "h": 2304,
+    "src": "assets/art-v26/V01.webp",
+    "w": 1024,
+    "h": 1536,
     "productionArtId": "V01",
     "sourceCommit": "fe603f6b88f7b4d4d7fb81ea7ef8852bfc40e63a",
     "sourceRepoPath": "art-candidates/20261023-action26-01a168f1/candidates/V01.png",
@@ -1020,13 +1124,21 @@
     "userApproved": true,
     "approvalDate": "2026-10-25",
     "pixelContentUnchanged": true,
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/action26/V01.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      414,
+      285
+    ]
   },
   "art_action26_v02": {
     "id": "art_action26_v02",
     "type": "ch",
     "name": "鲸鱼小姐_V02_常服·杯沿饮用",
-    "src": "assets/art-upgrade/action26/V02.webp",
+    "src": "assets/art-v26/V02.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V02",
@@ -1037,15 +1149,23 @@
     "userApproved": true,
     "approvalDate": "2026-10-25",
     "pixelContentUnchanged": true,
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/action26/V02.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      421,
+      304
+    ]
   },
   "art_action26_v03": {
     "id": "art_action26_v03",
     "type": "ch",
     "name": "鲸鱼小姐_V03_吊带裙·藏尾平常",
-    "src": "assets/art-upgrade/action26/V03.webp",
-    "w": 1536,
-    "h": 2304,
+    "src": "assets/art-v26/V03.webp",
+    "w": 1024,
+    "h": 1536,
     "productionArtId": "V03",
     "sourceCommit": "fe603f6b88f7b4d4d7fb81ea7ef8852bfc40e63a",
     "sourceRepoPath": "art-candidates/20261023-action26-01a168f1/candidates/V03.png",
@@ -1054,13 +1174,21 @@
     "userApproved": true,
     "approvalDate": "2026-10-25",
     "pixelContentUnchanged": true,
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/action26/V03.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      483,
+      314
+    ]
   },
   "art_action26_v04": {
     "id": "art_action26_v04",
     "type": "ch",
     "name": "鲸鱼小姐_V04_吊带裙·藏尾得意",
-    "src": "assets/art-upgrade/action26/V04.webp",
+    "src": "assets/art-v26/V04.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V04",
@@ -1071,13 +1199,21 @@
     "userApproved": true,
     "approvalDate": "2026-10-25",
     "pixelContentUnchanged": true,
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/action26/V04.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      501,
+      328
+    ]
   },
   "art_action26_v05": {
     "id": "art_action26_v05",
     "type": "ch",
     "name": "鲸鱼小姐_V05_吊带裙·接蓝贝壳手链",
-    "src": "assets/art-upgrade/action26/V05.webp",
+    "src": "assets/art-v26/V05.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V05",
@@ -1088,13 +1224,21 @@
     "userApproved": true,
     "approvalDate": "2026-10-25",
     "pixelContentUnchanged": true,
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/action26/V05.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      463,
+      324
+    ]
   },
   "art_action26_v06": {
     "id": "art_action26_v06",
     "type": "ch",
     "name": "鲸鱼小姐_V06_吊带裙·抬腕偷看手链",
-    "src": "assets/art-upgrade/action26/V06.webp",
+    "src": "assets/art-v26/V06.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V06",
@@ -1105,13 +1249,21 @@
     "userApproved": true,
     "approvalDate": "2026-10-25",
     "pixelContentUnchanged": true,
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/action26/V06.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      472,
+      336
+    ]
   },
   "art_action26_v08": {
     "id": "art_action26_v08",
     "type": "ch",
     "name": "鲸鱼小姐_V08_常服·微蹲捧海星",
-    "src": "assets/art-upgrade/action26/V08.webp",
+    "src": "assets/art-v26/V08.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V08",
@@ -1122,13 +1274,21 @@
     "userApproved": true,
     "approvalDate": "2026-10-25",
     "pixelContentUnchanged": true,
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/action26/V08.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      334,
+      499
+    ]
   },
   "art_action26_v10": {
     "id": "art_action26_v10",
     "type": "ch",
     "name": "鲸鱼小姐_V10_常服·坐着吃小鱼干",
-    "src": "assets/art-upgrade/action26/V10.webp",
+    "src": "assets/art-v26/V10.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V10",
@@ -1141,13 +1301,21 @@
     "pixelContentUnchanged": true,
     "character": "鲸鱼小姐",
     "integrationStatus": "withdrawn_by_user",
-    "withdrawalDate": "2026-10-25"
+    "withdrawalDate": "2026-10-25",
+    "previousSourcePath": "assets/art-upgrade/action26/V10.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      339,
+      381
+    ]
   },
   "art_action26_v11": {
     "id": "art_action26_v11",
     "type": "ch",
     "name": "鲸鱼小姐_V11_常服·鱼干停嘴边",
-    "src": "assets/art-upgrade/action26/V11.webp",
+    "src": "assets/art-v26/V11.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V11",
@@ -1160,13 +1328,21 @@
     "pixelContentUnchanged": true,
     "character": "鲸鱼小姐",
     "integrationStatus": "withdrawn_by_user",
-    "withdrawalDate": "2026-10-25"
+    "withdrawalDate": "2026-10-25",
+    "previousSourcePath": "assets/art-upgrade/action26/V11.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      391,
+      417
+    ]
   },
   "art_action26_v12": {
     "id": "art_action26_v12",
     "type": "ch",
     "name": "鲸鱼小姐_V12_常服·站着扣留手机",
-    "src": "assets/art-upgrade/action26/V12.webp",
+    "src": "assets/art-v26/V12.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V12",
@@ -1177,13 +1353,21 @@
     "userApproved": true,
     "approvalDate": "2026-10-25",
     "pixelContentUnchanged": true,
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/action26/V12.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      412,
+      289
+    ]
   },
   "art_action26_v15": {
     "id": "art_action26_v15",
     "type": "ch",
     "name": "鲸鱼小姐_V15_常服·抱膝搁下巴",
-    "src": "assets/art-upgrade/action26/V15.webp",
+    "src": "assets/art-v26/V15.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V15",
@@ -1196,13 +1380,21 @@
     "pixelContentUnchanged": true,
     "character": "鲸鱼小姐",
     "integrationStatus": "withdrawn_by_user",
-    "withdrawalDate": "2026-10-25"
+    "withdrawalDate": "2026-10-25",
+    "previousSourcePath": "assets/art-upgrade/action26/V15.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      393,
+      552
+    ]
   },
   "art_action26_v16": {
     "id": "art_action26_v16",
     "type": "ch",
     "name": "鲸鱼小姐_V16_常服·闭眼尝布丁",
-    "src": "assets/art-upgrade/action26/V16.webp",
+    "src": "assets/art-v26/V16.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V16",
@@ -1215,13 +1407,21 @@
     "pixelContentUnchanged": true,
     "character": "鲸鱼小姐",
     "integrationStatus": "withdrawn_by_user",
-    "withdrawalDate": "2026-10-25"
+    "withdrawalDate": "2026-10-25",
+    "previousSourcePath": "assets/art-upgrade/action26/V16.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      388,
+      387
+    ]
   },
   "art_action26_v17": {
     "id": "art_action26_v17",
     "type": "ch",
     "name": "鲸鱼小姐_V17_常服·端走布丁回望",
-    "src": "assets/art-upgrade/action26/V17.webp",
+    "src": "assets/art-v26/V17.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V17",
@@ -1232,13 +1432,21 @@
     "userApproved": true,
     "approvalDate": "2026-10-25",
     "pixelContentUnchanged": true,
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/action26/V17.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      401,
+      277
+    ]
   },
   "art_action26_v23": {
     "id": "art_action26_v23",
     "type": "ch",
     "name": "鲸鱼小姐_V23_常服·抱木盒正面",
-    "src": "assets/art-upgrade/action26/V23.webp",
+    "src": "assets/art-v26/V23.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V23",
@@ -1249,13 +1457,21 @@
     "userApproved": true,
     "approvalDate": "2026-10-25",
     "pixelContentUnchanged": true,
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/action26/V23.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      438,
+      260
+    ]
   },
   "art_action26_v24": {
     "id": "art_action26_v24",
     "type": "ch",
     "name": "鲸鱼小姐_V24_常服·门口背身抱木盒",
-    "src": "assets/art-upgrade/action26/V24.webp",
+    "src": "assets/art-v26/V24.webp",
     "w": 1024,
     "h": 1536,
     "productionArtId": "V24",
@@ -1266,6 +1482,14 @@
     "userApproved": true,
     "approvalDate": "2026-10-25",
     "pixelContentUnchanged": true,
-    "character": "鲸鱼小姐"
+    "character": "鲸鱼小姐",
+    "previousSourcePath": "assets/art-upgrade/action26/V24.webp",
+    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "actingEyes": [
+      386,
+      251
+    ]
   }
 }

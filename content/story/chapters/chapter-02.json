@@ -106,7 +106,7 @@
       "id": "wod0fzli",
       "speaker": "",
       "text": "只有一行小字，用贝壳压在礁石上——",
-      "bg": "qla5b3w0",
+      "bg": "art_v26_c04a",
       "sprites": [],
       "ambience": [
         {
@@ -144,7 +144,7 @@
       "id": "g8mglqiu",
       "speaker": "",
       "text": "『本小姐今天不在。』",
-      "bg": "qla5b3w0",
+      "bg": "art_v26_c04a",
       "sprites": [],
       "ambience": [
         {
@@ -182,7 +182,7 @@
       "id": "h2tzp1sk",
       "speaker": "",
       "text": "……以及礁石后面，露出的一小截亮蓝色的发顶。",
-      "bg": "qla5b3w0",
+      "bg": "art_v26_c04a",
       "sprites": [],
       "ambience": [
         {
@@ -220,7 +220,7 @@
       "id": "4kcuh7ue",
       "speaker": "我",
       "text": "「加桂花的来了。」",
-      "bg": "qla5b3w0",
+      "bg": "art_v26_c04a",
       "sprites": [],
       "ambience": [
         {
@@ -258,7 +258,7 @@
       "id": "lffkdixc",
       "speaker": "",
       "text": "发顶动了动。没出来。",
-      "bg": "qla5b3w0",
+      "bg": "art_v26_c04a",
       "sprites": [],
       "ambience": [
         {
@@ -297,7 +297,7 @@
       "id": "f3o1uyy0",
       "speaker": "鲸鱼小姐",
       "text": "「……谁说在等你的。」",
-      "bg": "qla5b3w0",
+      "bg": "art_v26_c04a",
       "sprites": [],
       "ambience": [
         {
@@ -342,8 +342,8 @@
         {
           "uid": "pj7k3972",
           "asset": "art_upgrade_p01",
-          "x": 926.25,
-          "y": 1008.12,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -390,8 +390,8 @@
         {
           "uid": "pj7k3972",
           "asset": "xfg3qcn2",
-          "x": 900.0,
-          "y": 1000.0,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -460,8 +460,8 @@
         {
           "uid": "pj7k3972",
           "asset": "xfg3qcn2",
-          "x": 900.0,
-          "y": 1000.0,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -508,8 +508,8 @@
         {
           "uid": "pj7k3972",
           "asset": "z869j1e3",
-          "x": 909.38,
-          "y": 1009.29,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -556,8 +556,8 @@
         {
           "uid": "pj7k3972",
           "asset": "xfg3qcn2",
-          "x": 900.0,
-          "y": 1000.0,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -604,8 +604,8 @@
         {
           "uid": "pj7k3972",
           "asset": "xfg3qcn2",
-          "x": 900.0,
-          "y": 1000.0,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -660,8 +660,8 @@
         {
           "uid": "pj7k3972",
           "asset": "z869j1e3",
-          "x": 909.38,
-          "y": 1009.29,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -708,8 +708,8 @@
         {
           "uid": "pj7k3972",
           "asset": "z869j1e3",
-          "x": 909.38,
-          "y": 1009.29,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -756,8 +756,8 @@
         {
           "uid": "pj7k3972",
           "asset": "z869j1e3",
-          "x": 909.38,
-          "y": 1009.29,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -804,8 +804,8 @@
         {
           "uid": "pj7k3972",
           "asset": "z869j1e3",
-          "x": 909.38,
-          "y": 1009.29,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -852,8 +852,8 @@
         {
           "uid": "pj7k3972",
           "asset": "art_action26_v02",
-          "x": 909.38,
-          "y": 1009.29,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right",
@@ -901,8 +901,8 @@
         {
           "uid": "pj7k3972",
           "asset": "x013srmu",
-          "x": 895.0,
-          "y": 1005.62,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -949,8 +949,8 @@
         {
           "uid": "pj7k3972",
           "asset": "x013srmu",
-          "x": 895.0,
-          "y": 1005.62,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -997,8 +997,8 @@
         {
           "uid": "pj7k3972",
           "asset": "x013srmu",
-          "x": 895.0,
-          "y": 1005.62,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -1045,8 +1045,8 @@
         {
           "uid": "pj7k3972",
           "asset": "x013srmu",
-          "x": 895.0,
-          "y": 1005.62,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -1093,8 +1093,8 @@
         {
           "uid": "pj7k3972",
           "asset": "x013srmu",
-          "x": 895.0,
-          "y": 1005.62,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -1141,8 +1141,8 @@
         {
           "uid": "pj7k3972",
           "asset": "2qshq03j",
-          "x": 902.5,
-          "y": 1013.75,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -1189,8 +1189,8 @@
         {
           "uid": "pj7k3972",
           "asset": "2qshq03j",
-          "x": 902.5,
-          "y": 1013.75,
+          "x": 900,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "in": "right"
@@ -1469,8 +1469,8 @@
         {
           "uid": "pj7k3972",
           "asset": "art_action26_v01",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right",
@@ -1514,8 +1514,8 @@
         {
           "uid": "pj7k3972",
           "asset": "art_action26_v02",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right",
@@ -1554,18 +1554,8 @@
       "id": "3frz0272",
       "speaker": "",
       "text": "喝到最后，她忽然停下来，盯着杯子里的桂花看了一会儿。",
-      "bg": "9vjefxje",
-      "sprites": [
-        {
-          "uid": "pj7k3972",
-          "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
-          "h": 1000.0,
-          "flip": false,
-          "in": "right"
-        }
-      ],
+      "bg": "art_v26_c04b",
+      "sprites": [],
       "ambience": [
         {
           "id": "amb_a01_waves_normal_v01",
@@ -1599,18 +1589,8 @@
       "id": "6s4ciafk",
       "speaker": "鲸鱼小姐",
       "text": "「……喂，人类。」",
-      "bg": "9vjefxje",
-      "sprites": [
-        {
-          "uid": "pj7k3972",
-          "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
-          "h": 1000.0,
-          "flip": false,
-          "in": "right"
-        }
-      ],
+      "bg": "art_v26_c04b",
+      "sprites": [],
       "ambience": [
         {
           "id": "amb_a01_waves_normal_v01",
@@ -1643,18 +1623,8 @@
       "id": "dfkb4sfb",
       "speaker": "鲸鱼小姐",
       "text": "「昨天那个，加桂花的要求。」",
-      "bg": "9vjefxje",
-      "sprites": [
-        {
-          "uid": "pj7k3972",
-          "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
-          "h": 1000.0,
-          "flip": false,
-          "in": "right"
-        }
-      ],
+      "bg": "art_v26_c04b",
+      "sprites": [],
       "ambience": [
         {
           "id": "amb_a01_waves_normal_v01",
@@ -1687,18 +1657,8 @@
       "id": "rkd43n5l",
       "speaker": "鲸鱼小姐",
       "text": "「你还记得，算你过关。」",
-      "bg": "9vjefxje",
-      "sprites": [
-        {
-          "uid": "pj7k3972",
-          "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
-          "h": 1000.0,
-          "flip": false,
-          "in": "right"
-        }
-      ],
+      "bg": "art_v26_c04b",
+      "sprites": [],
       "ambience": [
         {
           "id": "amb_a01_waves_normal_v01",
@@ -1736,8 +1696,8 @@
         {
           "uid": "pj7k3972",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -1780,8 +1740,8 @@
         {
           "uid": "pj7k3972",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -1824,8 +1784,8 @@
         {
           "uid": "pj7k3972",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -1868,8 +1828,8 @@
         {
           "uid": "pj7k3972",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -1934,8 +1894,8 @@
         {
           "uid": "pj7k3972",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2154,8 +2114,8 @@
         {
           "uid": "pj7k3972",
           "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2198,8 +2158,8 @@
         {
           "uid": "pj7k3972",
           "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2242,8 +2202,8 @@
         {
           "uid": "pj7k3972",
           "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2286,8 +2246,8 @@
         {
           "uid": "pj7k3972",
           "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2330,8 +2290,8 @@
         {
           "uid": "pj7k3972",
           "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2374,8 +2334,8 @@
         {
           "uid": "pj7k3972",
           "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2418,8 +2378,8 @@
         {
           "uid": "pj7k3972",
           "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2464,8 +2424,8 @@
         {
           "uid": "pj7k3972",
           "asset": "z869j1e3",
-          "x": 649.77,
-          "y": 1049.67,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2508,8 +2468,8 @@
         {
           "uid": "pj7k3972",
           "asset": "z869j1e3",
-          "x": 649.77,
-          "y": 1049.67,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2552,8 +2512,8 @@
         {
           "uid": "pj7k3972",
           "asset": "z869j1e3",
-          "x": 649.77,
-          "y": 1049.67,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2596,8 +2556,8 @@
         {
           "uid": "pj7k3972",
           "asset": "z869j1e3",
-          "x": 649.77,
-          "y": 1049.67,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2640,8 +2600,8 @@
         {
           "uid": "pj7k3972",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2684,8 +2644,8 @@
         {
           "uid": "pj7k3972",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2904,8 +2864,8 @@
         {
           "uid": "pj7k3972",
           "asset": "xfg3qcn2",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2948,8 +2908,8 @@
         {
           "uid": "pj7k3972",
           "asset": "art_upgrade_p14",
-          "x": 633.49,
-          "y": 1055.21,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -2992,8 +2952,8 @@
         {
           "uid": "pj7k3972",
           "asset": "art_upgrade_p14",
-          "x": 633.49,
-          "y": 1055.21,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -3036,8 +2996,8 @@
         {
           "uid": "pj7k3972",
           "asset": "art_upgrade_p14",
-          "x": 633.49,
-          "y": 1055.21,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -3080,8 +3040,8 @@
         {
           "uid": "pj7k3972",
           "asset": "art_upgrade_p14",
-          "x": 633.49,
-          "y": 1055.21,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -3124,8 +3084,8 @@
         {
           "uid": "pj7k3972",
           "asset": "art_upgrade_p14",
-          "x": 633.49,
-          "y": 1055.21,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -3168,8 +3128,8 @@
         {
           "uid": "pj7k3972",
           "asset": "art_upgrade_p14",
-          "x": 633.49,
-          "y": 1055.21,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "in": "right"
@@ -3632,8 +3592,8 @@
         {
           "uid": "mimdz81b",
           "asset": "art_upgrade_p14",
-          "x": 633.49,
-          "y": 1055.21,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3697,8 +3657,8 @@
         {
           "uid": "mimdz81b",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3740,8 +3700,8 @@
         {
           "uid": "mimdz81b",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3783,8 +3743,8 @@
         {
           "uid": "mimdz81b",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3826,8 +3786,8 @@
         {
           "uid": "mimdz81b",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3869,8 +3829,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3912,8 +3872,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3955,8 +3915,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3998,8 +3958,8 @@
         {
           "uid": "mimdz81b",
           "asset": "hfcyjlxm",
-          "x": 641.3,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4047,8 +4007,8 @@
         {
           "uid": "mimdz81b",
           "asset": "hfcyjlxm",
-          "x": 641.3,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4090,8 +4050,8 @@
         {
           "uid": "mimdz81b",
           "asset": "hfcyjlxm",
-          "x": 641.3,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4133,8 +4093,8 @@
         {
           "uid": "mimdz81b",
           "asset": "hfcyjlxm",
-          "x": 641.3,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4176,8 +4136,8 @@
         {
           "uid": "mimdz81b",
           "asset": "hfcyjlxm",
-          "x": 641.3,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4219,8 +4179,8 @@
         {
           "uid": "mimdz81b",
           "asset": "hfcyjlxm",
-          "x": 641.3,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4441,8 +4401,8 @@
         {
           "uid": "mimdz81b",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4484,8 +4444,8 @@
         {
           "uid": "mimdz81b",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4527,8 +4487,8 @@
         {
           "uid": "mimdz81b",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4570,8 +4530,8 @@
         {
           "uid": "mimdz81b",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4615,8 +4575,8 @@
         {
           "uid": "mimdz81b",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4658,8 +4618,8 @@
         {
           "uid": "mimdz81b",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4701,8 +4661,8 @@
         {
           "uid": "mimdz81b",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4744,8 +4704,8 @@
         {
           "uid": "mimdz81b",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4787,8 +4747,8 @@
         {
           "uid": "mimdz81b",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -4841,8 +4801,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -4885,8 +4845,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -4928,8 +4888,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -4971,8 +4931,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5014,8 +4974,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5057,8 +5017,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5100,8 +5060,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5143,8 +5103,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5186,8 +5146,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5229,8 +5189,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5294,8 +5254,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5337,8 +5297,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5380,8 +5340,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5423,8 +5383,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5466,8 +5426,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5509,8 +5469,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5552,8 +5512,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5595,8 +5555,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5638,8 +5598,8 @@
         {
           "uid": "mimdz81b",
           "asset": "wrwcdezj",
-          "x": 857.5,
-          "y": 1003.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5681,8 +5641,8 @@
         {
           "uid": "mimdz81b",
           "asset": "x013srmu",
-          "x": 855.0,
-          "y": 1005.62,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5724,8 +5684,8 @@
         {
           "uid": "mimdz81b",
           "asset": "x013srmu",
-          "x": 855.0,
-          "y": 1005.62,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5767,8 +5727,8 @@
         {
           "uid": "mimdz81b",
           "asset": "x013srmu",
-          "x": 855.0,
-          "y": 1005.62,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5810,8 +5770,8 @@
         {
           "uid": "mimdz81b",
           "asset": "x013srmu",
-          "x": 855.0,
-          "y": 1005.62,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5853,8 +5813,8 @@
         {
           "uid": "mimdz81b",
           "asset": "x013srmu",
-          "x": 855.0,
-          "y": 1005.62,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5896,8 +5856,8 @@
         {
           "uid": "mimdz81b",
           "asset": "x013srmu",
-          "x": 855.0,
-          "y": 1005.62,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5939,8 +5899,8 @@
         {
           "uid": "mimdz81b",
           "asset": "xfg3qcn2",
-          "x": 860.0,
-          "y": 1000.0,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -5982,8 +5942,8 @@
         {
           "uid": "mimdz81b",
           "asset": "xfg3qcn2",
-          "x": 860.0,
-          "y": 1000.0,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6025,8 +5985,8 @@
         {
           "uid": "mimdz81b",
           "asset": "xfg3qcn2",
-          "x": 860.0,
-          "y": 1000.0,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6068,8 +6028,8 @@
         {
           "uid": "mimdz81b",
           "asset": "x013srmu",
-          "x": 855.0,
-          "y": 1005.62,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6111,8 +6071,8 @@
         {
           "uid": "mimdz81b",
           "asset": "x013srmu",
-          "x": 855.0,
-          "y": 1005.62,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6154,8 +6114,8 @@
         {
           "uid": "mimdz81b",
           "asset": "x013srmu",
-          "x": 855.0,
-          "y": 1005.62,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6199,8 +6159,8 @@
         {
           "uid": "mimdz81b",
           "asset": "z869j1e3",
-          "x": 869.38,
-          "y": 1009.29,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6242,8 +6202,8 @@
         {
           "uid": "mimdz81b",
           "asset": "z869j1e3",
-          "x": 869.38,
-          "y": 1009.29,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6285,8 +6245,8 @@
         {
           "uid": "mimdz81b",
           "asset": "88v1dull",
-          "x": 858.75,
-          "y": 1006.88,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6328,8 +6288,8 @@
         {
           "uid": "mimdz81b",
           "asset": "88v1dull",
-          "x": 858.75,
-          "y": 1006.88,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6371,8 +6331,8 @@
         {
           "uid": "mimdz81b",
           "asset": "88v1dull",
-          "x": 858.75,
-          "y": 1006.88,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6414,8 +6374,8 @@
         {
           "uid": "mimdz81b",
           "asset": "88v1dull",
-          "x": 858.75,
-          "y": 1006.88,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6463,8 +6423,8 @@
         {
           "uid": "mimdz81b",
           "asset": "hfcyjlxm",
-          "x": 861.25,
-          "y": 1001.88,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6508,8 +6468,8 @@
         {
           "uid": "mimdz81b",
           "asset": "hfcyjlxm",
-          "x": 861.25,
-          "y": 1001.88,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6551,8 +6511,8 @@
         {
           "uid": "mimdz81b",
           "asset": "xfg3qcn2",
-          "x": 860.0,
-          "y": 1000.0,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6594,8 +6554,8 @@
         {
           "uid": "mimdz81b",
           "asset": "xfg3qcn2",
-          "x": 860.0,
-          "y": 1000.0,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6637,8 +6597,8 @@
         {
           "uid": "mimdz81b",
           "asset": "xfg3qcn2",
-          "x": 860.0,
-          "y": 1000.0,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6680,8 +6640,8 @@
         {
           "uid": "mimdz81b",
           "asset": "2qshq03j",
-          "x": 862.5,
-          "y": 1013.75,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6723,8 +6683,8 @@
         {
           "uid": "mimdz81b",
           "asset": "2qshq03j",
-          "x": 862.5,
-          "y": 1013.75,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6766,8 +6726,8 @@
         {
           "uid": "mimdz81b",
           "asset": "2qshq03j",
-          "x": 862.5,
-          "y": 1013.75,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6809,8 +6769,8 @@
         {
           "uid": "mimdz81b",
           "asset": "x013srmu",
-          "x": 855.0,
-          "y": 1005.62,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6852,8 +6812,8 @@
         {
           "uid": "mimdz81b",
           "asset": "x013srmu",
-          "x": 855.0,
-          "y": 1005.62,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -6895,8 +6855,8 @@
         {
           "uid": "mimdz81b",
           "asset": "x013srmu",
-          "x": 855.0,
-          "y": 1005.62,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false
         }
@@ -7075,7 +7035,7 @@
       "id": "qmcoedvg",
       "speaker": "",
       "text": "天黑透了，我还坐在礁石上。翻开笔记本，契约那一页的最下方，多了一行不是她写的、也不是我写的字。",
-      "bg": "acqkjhf8",
+      "bg": "art_v26_c04c",
       "sprites": [],
       "ambience": [
         {
@@ -7111,7 +7071,7 @@
       "id": "hjpxvyn2",
       "speaker": "",
       "text": "是桂花。",
-      "bg": "acqkjhf8",
+      "bg": "art_v26_c04c",
       "sprites": [],
       "ambience": [
         {
@@ -7145,7 +7105,7 @@
       "id": "mhq5o9pv",
       "speaker": "",
       "text": "几朵压平的、淡黄色的桂花。",
-      "bg": "acqkjhf8",
+      "bg": "art_v26_c04c",
       "sprites": [],
       "ambience": [
         {
@@ -7179,7 +7139,7 @@
       "id": "ixxo305v",
       "speaker": "",
       "text": "我拿起笔，在日期下面补了一行小字。",
-      "bg": "acqkjhf8",
+      "bg": "art_v26_c04c",
       "sprites": [],
       "ambience": [
         {
@@ -7213,7 +7173,7 @@
       "id": "6l8jf42a",
       "speaker": "",
       "text": "『暗号的本质：当记忆靠不住的时候——』",
-      "bg": "acqkjhf8",
+      "bg": "art_v26_c04c",
       "sprites": [],
       "ambience": [
         {
@@ -7247,7 +7207,7 @@
       "id": "8jzfi71p",
       "speaker": "",
       "text": "『只要对得上暗号，她就是她。我就是我。』",
-      "bg": "acqkjhf8",
+      "bg": "art_v26_c04c",
       "sprites": [],
       "ambience": [
         {
@@ -7281,7 +7241,7 @@
       "id": "yijv1xzp",
       "speaker": "",
       "text": "收本子的时候，我想起她的手腕内侧有一道口子，泡得发白。",
-      "bg": "acqkjhf8",
+      "bg": "art_v26_c04d",
       "sprites": [],
       "ambience": [
         {
@@ -7315,7 +7275,7 @@
       "id": "a07puhm9",
       "speaker": "",
       "text": "白天搬礁石压出来的。",
-      "bg": "acqkjhf8",
+      "bg": "art_v26_c04d",
       "sprites": [],
       "ambience": [
         {
@@ -7349,18 +7309,8 @@
       "id": "ngfxexp1",
       "speaker": "鲸鱼小姐",
       "text": "「看什么。小伤。海里的生灵愈合得快，三天就好。」",
-      "bg": "acqkjhf8",
-      "sprites": [
-        {
-          "uid": "q1az3dwx",
-          "asset": "wrwcdezj",
-          "x": 637.4,
-          "y": 1043.26,
-          "h": 1000.0,
-          "flip": false,
-          "look": "gray"
-        }
-      ],
+      "bg": "art_v26_c04d",
+      "sprites": [],
       "ambience": [
         {
           "id": "amb_a02_waves_soft_v01",

@@ -376,19 +376,8 @@
       "id": "ktsw1bk3",
       "speaker": "???",
       "text": "「——！！」",
-      "bg": "8eo1nf7q",
-      "sprites": [
-        {
-          "uid": "xxr40kgb",
-          "asset": "88v1dull",
-          "x": 638.7,
-          "y": 1047.16,
-          "h": 1000.0,
-          "flip": false,
-          "in": "pop",
-          "look": "shadow"
-        }
-      ],
+      "bg": "art_v26_c01a",
+      "sprites": [],
       "ambience": [
         {
           "id": "amb_a01_waves_normal_v01",
@@ -423,19 +412,8 @@
       "id": "1hnzbz74",
       "speaker": "",
       "text": "整条“东西”猛地一甩。",
-      "bg": "8eo1nf7q",
-      "sprites": [
-        {
-          "uid": "xxr40kgb",
-          "asset": "88v1dull",
-          "x": 638.7,
-          "y": 1047.16,
-          "h": 1000.0,
-          "flip": false,
-          "in": "pop",
-          "look": "shadow"
-        }
-      ],
+      "bg": "art_v26_c01a",
+      "sprites": [],
       "ambience": [
         {
           "id": "amb_a01_waves_normal_v01",
@@ -476,7 +454,7 @@
       "id": "3urjqp90",
       "speaker": "",
       "text": "啪！",
-      "bg": "8eo1nf7q",
+      "bg": "art_v26_c01a",
       "sprites": [],
       "ambience": [
         {
@@ -521,7 +499,7 @@
       "id": "2g8ulb4e",
       "speaker": "",
       "text": "被拍得横着飞出去三米多远，结结实实喝了一大口海水。",
-      "bg": "8eo1nf7q",
+      "bg": "art_v26_c01a",
       "sprites": [],
       "ambience": [
         {
@@ -567,7 +545,7 @@
       "id": "u5c3u7fa",
       "speaker": "",
       "text": "笔记本脱手，在空中划出一道绝望的弧线——",
-      "bg": "8eo1nf7q",
+      "bg": "art_v26_c01a",
       "sprites": [],
       "ambience": [
         {
@@ -603,7 +581,7 @@
       "id": "opening_notebook_cry",
       "speaker": "我",
       "text": "不！！！！！！！！",
-      "bg": "8eo1nf7q",
+      "bg": "art_v26_c01a",
       "sprites": [],
       "ambience": [
         {
@@ -638,7 +616,7 @@
       "id": "opening_notebook_pause",
       "speaker": "",
       "text": "在那——",
-      "bg": "8eo1nf7q",
+      "bg": "art_v26_c01a",
       "sprites": [],
       "ambience": [
         {
@@ -842,8 +820,8 @@
         {
           "uid": "wvnywozo",
           "asset": "88v1dull",
-          "x": 638.7,
-          "y": 1047.16,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -887,8 +865,8 @@
         {
           "uid": "wvnywozo",
           "asset": "88v1dull",
-          "x": 638.7,
-          "y": 1047.16,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -930,8 +908,8 @@
         {
           "uid": "wvnywozo",
           "asset": "88v1dull",
-          "x": 638.7,
-          "y": 1047.16,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -974,8 +952,8 @@
         {
           "uid": "wvnywozo",
           "asset": "88v1dull",
-          "x": 638.7,
-          "y": 1047.16,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1023,8 +1001,8 @@
         {
           "uid": "wvnywozo",
           "asset": "88v1dull",
-          "x": 638.7,
-          "y": 1047.16,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1067,8 +1045,8 @@
         {
           "uid": "wvnywozo",
           "asset": "88v1dull",
-          "x": 638.7,
-          "y": 1047.16,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1110,8 +1088,8 @@
         {
           "uid": "wvnywozo",
           "asset": "88v1dull",
-          "x": 638.7,
-          "y": 1047.16,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1159,8 +1137,8 @@
         {
           "uid": "wvnywozo",
           "asset": "88v1dull",
-          "x": 638.7,
-          "y": 1047.16,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1205,8 +1183,8 @@
         {
           "uid": "wvnywozo",
           "asset": "z869j1e3",
-          "x": 649.77,
-          "y": 1049.67,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1248,8 +1226,8 @@
         {
           "uid": "wvnywozo",
           "asset": "art_upgrade_p07",
-          "x": 638.05,
-          "y": 1044.56,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1291,8 +1269,8 @@
         {
           "uid": "wvnywozo",
           "asset": "art_upgrade_p07",
-          "x": 638.05,
-          "y": 1044.56,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1334,8 +1312,8 @@
         {
           "uid": "wvnywozo",
           "asset": "art_upgrade_p07",
-          "x": 638.05,
-          "y": 1044.56,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1503,8 +1481,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p14",
-          "x": 633.49,
-          "y": 1055.21,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1546,8 +1524,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p14",
-          "x": 633.49,
-          "y": 1055.21,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1589,8 +1567,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p14",
-          "x": 633.49,
-          "y": 1055.21,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1632,8 +1610,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p14",
-          "x": 633.49,
-          "y": 1055.21,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1675,8 +1653,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "hfcyjlxm",
-          "x": 641.3,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1718,8 +1696,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "hfcyjlxm",
-          "x": 641.3,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1762,8 +1740,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "hfcyjlxm",
-          "x": 641.3,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1807,8 +1785,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p02",
-          "x": 683.91,
-          "y": 1019.82,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1850,8 +1828,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p02",
-          "x": 683.91,
-          "y": 1019.82,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1915,8 +1893,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p02",
-          "x": 683.91,
-          "y": 1019.82,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -1960,8 +1938,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2003,8 +1981,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2046,8 +2024,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2089,8 +2067,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "2qshq03j",
-          "x": 642.6,
-          "y": 1054.32,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2134,8 +2112,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2177,8 +2155,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2220,8 +2198,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2263,8 +2241,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2306,8 +2284,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2350,8 +2328,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "cbx03q1l",
-          "x": 666.69,
-          "y": 1041.95,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2570,14 +2548,14 @@
       "ending": "",
       "id": "no3hzp1r",
       "speaker": "",
-      "text": "她转身要走。蓝黑色的长发在水里铺开，像一小片退潮前的夜。",
+      "text": "她转身要走。亮蓝色的长发在水里铺开，像一小片退潮前的夜。",
       "bg": "8eo1nf7q",
       "sprites": [
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p09",
-          "x": 731.8,
-          "y": 1048.46,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -2620,8 +2598,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p09",
-          "x": 731.8,
-          "y": 1048.46,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -2664,8 +2642,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p09",
-          "x": 731.8,
-          "y": 1048.46,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -2708,8 +2686,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "x013srmu",
-          "x": 634.79,
-          "y": 1045.86,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2751,8 +2729,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "x013srmu",
-          "x": 634.79,
-          "y": 1045.86,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2794,8 +2772,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "x013srmu",
-          "x": 634.79,
-          "y": 1045.86,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2837,8 +2815,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "x013srmu",
-          "x": 634.79,
-          "y": 1045.86,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2880,8 +2858,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "x013srmu",
-          "x": 634.79,
-          "y": 1045.86,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2925,8 +2903,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "z869j1e3",
-          "x": 649.77,
-          "y": 1049.67,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -2968,8 +2946,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "z869j1e3",
-          "x": 649.77,
-          "y": 1049.67,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3017,8 +2995,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "z869j1e3",
-          "x": 649.77,
-          "y": 1049.67,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3060,8 +3038,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "z869j1e3",
-          "x": 649.77,
-          "y": 1049.67,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3103,8 +3081,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "x013srmu",
-          "x": 634.79,
-          "y": 1045.86,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3146,8 +3124,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "x013srmu",
-          "x": 634.79,
-          "y": 1045.86,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3191,8 +3169,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "z869j1e3",
-          "x": 649.77,
-          "y": 1049.67,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3234,8 +3212,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "z869j1e3",
-          "x": 649.77,
-          "y": 1049.67,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3277,8 +3255,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "z869j1e3",
-          "x": 649.77,
-          "y": 1049.67,
+          "x": 640,
+          "y": 1040,
           "h": 1000.0,
           "flip": false
         }
@@ -3457,8 +3435,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p01",
-          "x": 843.52,
-          "y": 907.28,
+          "x": 830,
+          "y": 905,
           "h": 860.0,
           "flip": false
         }
@@ -3506,8 +3484,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p10",
-          "x": 816.64,
-          "y": 902.8,
+          "x": 830,
+          "y": 905,
           "h": 860.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -3550,8 +3528,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p10",
-          "x": 816.64,
-          "y": 902.8,
+          "x": 830,
+          "y": 905,
           "h": 860.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -3600,8 +3578,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p10",
-          "x": 816.64,
-          "y": 902.8,
+          "x": 830,
+          "y": 905,
           "h": 860.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -3644,8 +3622,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p10",
-          "x": 816.64,
-          "y": 902.8,
+          "x": 830,
+          "y": 905,
           "h": 860.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -3688,8 +3666,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p10",
-          "x": 816.64,
-          "y": 902.8,
+          "x": 830,
+          "y": 905,
           "h": 860.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -3734,8 +3712,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p06",
-          "x": 768.57,
-          "y": 993.46,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -3778,8 +3756,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p06",
-          "x": 768.57,
-          "y": 993.46,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -3822,8 +3800,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p06",
-          "x": 768.57,
-          "y": 993.46,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -3866,8 +3844,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p06",
-          "x": 768.57,
-          "y": 993.46,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -3932,8 +3910,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p06",
-          "x": 768.57,
-          "y": 993.46,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -3976,8 +3954,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p06",
-          "x": 768.57,
-          "y": 993.46,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -4020,8 +3998,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p06",
-          "x": 768.57,
-          "y": 993.46,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -4064,8 +4042,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p06",
-          "x": 768.57,
-          "y": 993.46,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -4108,8 +4086,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p06",
-          "x": 768.57,
-          "y": 993.46,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -4152,8 +4130,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p06",
-          "x": 768.57,
-          "y": 993.46,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -4196,8 +4174,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p06",
-          "x": 768.57,
-          "y": 993.46,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false
         }
@@ -4239,8 +4217,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "z869j1e3",
-          "x": 769.18,
-          "y": 989.09,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false
         }
@@ -4288,8 +4266,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "z869j1e3",
-          "x": 769.18,
-          "y": 989.09,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false
         }
@@ -4331,8 +4309,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "x013srmu",
-          "x": 755.1,
-          "y": 985.51,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false
         }
@@ -4374,8 +4352,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "x013srmu",
-          "x": 755.1,
-          "y": 985.51,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false
         }
@@ -4417,8 +4395,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "x013srmu",
-          "x": 755.1,
-          "y": 985.51,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false
         }
@@ -4460,8 +4438,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "cbx03q1l",
-          "x": 785.09,
-          "y": 981.84,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false
         }
@@ -4503,8 +4481,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "cbx03q1l",
-          "x": 785.09,
-          "y": 981.84,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false
         }
@@ -4546,8 +4524,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p14",
-          "x": 753.88,
-          "y": 994.3,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false
         }
@@ -4589,8 +4567,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "art_upgrade_p14",
-          "x": 753.88,
-          "y": 994.3,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false
         }
@@ -4632,8 +4610,8 @@
         {
           "uid": "mq79wt9x",
           "asset": "xfg3qcn2",
-          "x": 760.0,
-          "y": 980.0,
+          "x": 760,
+          "y": 1000,
           "h": 940.0,
           "flip": false
         }
@@ -4947,8 +4925,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "art_upgrade_p09",
-          "x": 848.12,
-          "y": 1008.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -4991,8 +4969,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "art_upgrade_p09",
-          "x": 848.12,
-          "y": 1008.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -5057,8 +5035,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "art_upgrade_p09",
-          "x": 848.12,
-          "y": 1008.12,
+          "x": 860,
+          "y": 1005,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -5146,8 +5124,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "z869j1e3",
-          "x": 769.38,
-          "y": 1009.29,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -5189,8 +5167,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "x013srmu",
-          "x": 755.0,
-          "y": 1005.62,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -5233,8 +5211,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "x013srmu",
-          "x": 755.0,
-          "y": 1005.62,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -5277,8 +5255,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "x013srmu",
-          "x": 755.0,
-          "y": 1005.62,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -5321,8 +5299,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "x013srmu",
-          "x": 755.0,
-          "y": 1005.62,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -5365,8 +5343,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "x013srmu",
-          "x": 755.0,
-          "y": 1005.62,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -5409,8 +5387,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "x013srmu",
-          "x": 755.0,
-          "y": 1005.62,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -5453,8 +5431,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "x013srmu",
-          "x": 755.0,
-          "y": 1005.62,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -5497,8 +5475,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "2qshq03j",
-          "x": 769.38,
-          "y": 1009.29,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -5541,8 +5519,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "2qshq03j",
-          "x": 762.5,
-          "y": 1013.75,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -5584,8 +5562,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "2qshq03j",
-          "x": 762.5,
-          "y": 1013.75,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -5627,8 +5605,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "2qshq03j",
-          "x": 762.5,
-          "y": 1013.75,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -5670,8 +5648,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "art_upgrade_p06",
-          "x": 768.75,
-          "y": 1013.75,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -5713,8 +5691,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "art_upgrade_p06",
-          "x": 768.75,
-          "y": 1013.75,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -5756,8 +5734,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "art_upgrade_p06",
-          "x": 768.75,
-          "y": 1013.75,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -5805,8 +5783,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "z869j1e3",
-          "x": 755.0,
-          "y": 1005.62,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -5850,8 +5828,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "z869j1e3",
-          "x": 769.38,
-          "y": 1009.29,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -5893,8 +5871,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "z869j1e3",
-          "x": 769.38,
-          "y": 1009.29,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -5936,8 +5914,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "art_upgrade_p06",
-          "x": 768.75,
-          "y": 1013.75,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -5980,8 +5958,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "art_upgrade_p06",
-          "x": 768.75,
-          "y": 1013.75,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -6024,8 +6002,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "art_upgrade_p06",
-          "x": 768.75,
-          "y": 1013.75,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -6068,8 +6046,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "art_upgrade_p06",
-          "x": 768.75,
-          "y": 1013.75,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false,
           "poseSwitch": "soft"
@@ -6112,8 +6090,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "wrwcdezj",
-          "x": 757.5,
-          "y": 1003.12,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -6155,8 +6133,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "wrwcdezj",
-          "x": 757.5,
-          "y": 1003.12,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -6198,8 +6176,8 @@
         {
           "uid": "xpmf5x7z",
           "asset": "wrwcdezj",
-          "x": 757.5,
-          "y": 1003.12,
+          "x": 760,
+          "y": 1000,
           "h": 960.0,
           "flip": false
         }
@@ -6326,7 +6304,7 @@
       "id": "z4w6ppbg",
       "speaker": "",
       "text": "她转身扎进深水区。",
-      "bg": "mzy4oec6",
+      "bg": "art_v26_c02b",
       "sprites": [],
       "ambience": [
         {
@@ -6359,8 +6337,8 @@
       "ending": "",
       "id": "4l0q4r5l",
       "speaker": "",
-      "text": "蓝黑色的长发在水面上留下一道弧线，很快消失了。",
-      "bg": "mzy4oec6",
+      "text": "亮蓝色的长发在水面上留下一道弧线，很快消失了。",
+      "bg": "art_v26_c02b",
       "sprites": [],
       "ambience": [
         {
@@ -6394,7 +6372,7 @@
       "id": "4c03l848",
       "speaker": "",
       "text": "只有一句话顺着浪花漂回来。",
-      "bg": "mzy4oec6",
+      "bg": "art_v26_c02b",
       "sprites": [],
       "ambience": [
         {
@@ -6428,7 +6406,7 @@
       "id": "ep3dnqif",
       "speaker": "",
       "text": "凶巴巴的，尾音却软得不像话——",
-      "bg": "mzy4oec6",
+      "bg": "art_v26_c02b",
       "sprites": [],
       "ambience": [
         {
@@ -6462,7 +6440,7 @@
       "id": "iuosg2a2",
       "speaker": "鲸鱼小姐",
       "text": "「酸梅汤里要加桂花！」",
-      "bg": "mzy4oec6",
+      "bg": "art_v26_c02b",
       "sprites": [],
       "ambience": [
         {
@@ -6496,7 +6474,7 @@
       "id": "gleiylad",
       "speaker": "鲸鱼小姐",
       "text": "「不加的话，连人带壶一起扔进深海！」",
-      "bg": "mzy4oec6",
+      "bg": "art_v26_c02b",
       "sprites": [],
       "ambience": [
         {

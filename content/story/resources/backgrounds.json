@@ -31,7 +31,7 @@
     "previousSourcePath": "assets/art-upgrade/C01.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/C01.webp",
     "productionArtId": "C01",
-    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelRequested": "TT Image 2.6 · XT-26vip",
     "modelReported": "image2.6-sunburst",
     "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "shot": {
@@ -104,11 +104,11 @@
     "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "shot": {
       "focus": [
-        0.5,
-        0.35
+        0.48,
+        0.36
       ],
-      "scale": 1.025,
-      "ms": 2200
+      "scale": 1.03,
+      "ms": 2400
     }
   },
   "w3km9isl": {
@@ -354,11 +354,11 @@
     "supersededBy": "art_action26_v12",
     "shot": {
       "focus": [
-        0.5,
-        0.35
+        0.46,
+        0.36
       ],
-      "scale": 1.025,
-      "ms": 2200
+      "scale": 1.03,
+      "ms": 2000
     }
   },
   "xndnkx8k": {
@@ -371,16 +371,16 @@
     "previousSourcePath": "assets/art-upgrade/C04.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/C04.png",
     "productionArtId": "C04",
-    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelRequested": "TT Image 2.6 · XT-26vip",
     "modelReported": "image2.6-sunburst",
     "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "shot": {
       "focus": [
-        0.5,
-        0.34
+        0.48,
+        0.14
       ],
-      "scale": 1.025,
-      "ms": 2200
+      "scale": 1.028,
+      "ms": 2400
     }
   },
   "c6r2xcnj": {
@@ -445,16 +445,16 @@
     "previousSourcePath": "assets/art-upgrade/C08.webp",
     "sourceMasterPath": "A素材库/art-upgrade/originals/C08.png",
     "productionArtId": "C08",
-    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelRequested": "TT Image 2.6 · XT-26vip",
     "modelReported": "image2.6-sunburst",
     "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "shot": {
       "focus": [
-        0.5,
-        0.36
+        0.48,
+        0.38
       ],
-      "scale": 1.025,
-      "ms": 2200
+      "scale": 1.028,
+      "ms": 2400
     }
   },
   "dxmnyp7j": {
@@ -1638,17 +1638,17 @@
     "h": 1440,
     "sourceMasterPath": "A素材库/art-upgrade/originals/C17.png",
     "productionArtId": "C17",
-    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelRequested": "TT Image 2.6 · XT-26vip",
     "modelReported": "image2.6-sunburst",
     "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/C17.webp",
     "shot": {
       "focus": [
-        0.5,
-        0.36
+        0.48,
+        0.38
       ],
-      "scale": 1.025,
-      "ms": 2200
+      "scale": 1.028,
+      "ms": 2400
     }
   },
   "art_upgrade_c20": {
@@ -1684,16 +1684,16 @@
     "h": 1440,
     "sourceMasterPath": "A素材库/art-upgrade/originals/C21.png",
     "productionArtId": "C21",
-    "modelRequested": "TT Image 2.6-WD-img26-tejia",
+    "modelRequested": "TT Image 2.6 · XT-26vip",
     "modelReported": "image2.6-sunburst",
     "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
     "previousSourcePath": "assets/art-upgrade/C21.webp",
     "shot": {
       "focus": [
-        0.5,
-        0.36
+        0.48,
+        0.38
       ],
-      "scale": 1.025,
+      "scale": 1.028,
       "ms": 2400
     }
   },
@@ -1996,10 +1996,10 @@
     "previousSourcePath": "assets/art-upgrade/C27.webp",
     "shot": {
       "focus": [
-        0.5,
+        0.44,
         0.36
       ],
-      "scale": 1.025,
+      "scale": 1.028,
       "ms": 2200
     }
   },
@@ -2308,5 +2308,155 @@
       "scale": 1.03,
       "ms": 2000
     }
+  },
+  "art_v26_c01a": {
+    "id": "art_v26_c01a",
+    "type": "bg",
+    "name": "CG_初遇甩尾激浪",
+    "src": "assets/art-v26/C01A.webp",
+    "w": 2560,
+    "h": 1440,
+    "cg": true,
+    "lighting": "day",
+    "reviewStatus": "reconstructed_v26",
+    "reviewNote": "第一章初遇甩尾激浪新制商业级事件CG（无剧透脸部露面），已用 image2.6 sunburst + gpt-anime-denoise 复核通过。",
+    "productionArtId": "C01A",
+    "modelRequested": "TT Image 2.6 · XT-26vip",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "shot": {
+      "focus": [
+        0.58,
+        0.34
+      ],
+      "scale": 1.035,
+      "ms": 2000
+    },
+    "previewExcluded": false
+  },
+  "art_v26_c02b": {
+    "id": "art_v26_c02b",
+    "type": "bg",
+    "name": "CG_暮色挥别·加桂花",
+    "src": "assets/art-v26/C02B.webp",
+    "w": 2560,
+    "h": 1440,
+    "cg": true,
+    "lighting": "sunset",
+    "reviewStatus": "reconstructed_v26",
+    "reviewNote": "第一章黄昏浅滩回头喊「酸梅汤里要加桂花」新制事件CG，已用 image2.6 sunburst + gpt-anime-denoise 复核通过。",
+    "productionArtId": "C02B",
+    "modelRequested": "TT Image 2.6 · XT-26vip",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "shot": {
+      "focus": [
+        0.46,
+        0.36
+      ],
+      "scale": 1.03,
+      "ms": 2400
+    },
+    "previewExcluded": false
+  },
+  "art_v26_c04a": {
+    "id": "art_v26_c04a",
+    "type": "bg",
+    "name": "CG_礁石后偷看与字条",
+    "src": "assets/art-v26/C04A.webp",
+    "w": 2560,
+    "h": 1440,
+    "cg": true,
+    "lighting": "day",
+    "reviewStatus": "reconstructed_v26",
+    "reviewNote": "第二章开场贝壳压字条与礁石后亮蓝发顶偷看新制事件CG，已用 image2.6 sunburst + gpt-anime-denoise 复核通过。",
+    "productionArtId": "C04A",
+    "modelRequested": "TT Image 2.6 · XT-26vip",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "shot": {
+      "focus": [
+        0.56,
+        0.18
+      ],
+      "scale": 1.03,
+      "ms": 2400
+    },
+    "previewExcluded": false
+  },
+  "art_v26_c04b": {
+    "id": "art_v26_c04b",
+    "type": "bg",
+    "name": "CG_桂花酸梅汤凝视",
+    "src": "assets/art-v26/C04B.webp",
+    "w": 2560,
+    "h": 1440,
+    "cg": true,
+    "lighting": "day",
+    "reviewStatus": "reconstructed_v26",
+    "reviewNote": "第二章举杯凝视逆光桂花酸梅汤新制事件CG，已用 image2.6 sunburst + gpt-anime-denoise 复核通过。",
+    "productionArtId": "C04B",
+    "modelRequested": "TT Image 2.6 · XT-26vip",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "shot": {
+      "focus": [
+        0.46,
+        0.18
+      ],
+      "scale": 1.03,
+      "ms": 2200
+    },
+    "previewExcluded": false
+  },
+  "art_v26_c04c": {
+    "id": "art_v26_c04c",
+    "type": "bg",
+    "name": "CG_契约页的干桂花",
+    "src": "assets/art-v26/C04C.webp",
+    "w": 2560,
+    "h": 1440,
+    "cg": true,
+    "lighting": "night",
+    "reviewStatus": "reconstructed_v26",
+    "reviewNote": "第二章月夜礁石契约页压平干桂花静物意境CG，已用 image2.6 sunburst + gpt-anime-denoise 复核通过。",
+    "productionArtId": "C04C",
+    "modelRequested": "TT Image 2.6 · XT-26vip",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "shot": {
+      "focus": [
+        0.56,
+        0.44
+      ],
+      "scale": 1.03,
+      "ms": 2600
+    },
+    "previewExcluded": false
+  },
+  "art_v26_c04d": {
+    "id": "art_v26_c04d",
+    "type": "bg",
+    "name": "CG_手腕小伤回眸",
+    "src": "assets/art-v26/C04D.webp",
+    "w": 2560,
+    "h": 1440,
+    "cg": true,
+    "lighting": "night",
+    "reviewStatus": "reconstructed_v26",
+    "reviewNote": "第二章尾声月下回眸轻掩手腕小伤回忆CG，已用 image2.6 sunburst + gpt-anime-denoise 复核通过。",
+    "productionArtId": "C04D",
+    "modelRequested": "TT Image 2.6 · XT-26vip",
+    "modelReported": "image2.6-sunburst",
+    "imageQualityReported": "max/low-complexity/2K/gpt-anime-denoise",
+    "shot": {
+      "focus": [
+        0.46,
+        0.36
+      ],
+      "scale": 1.028,
+      "ms": 2600
+    },
+    "previewExcluded": false
   }
 }

@@ -53,6 +53,21 @@ function grade(metadata: JsonObject): string {
   return `brightness(${brightness}) saturate(${saturation}) ${warmth > 0 ? `sepia(${warmth * 0.16})` : `hue-rotate(${warmth * 6}deg)`}`;
 }
 
+function ambientTheme(metadata: JsonObject): string {
+  const pid = typeof metadata.productionArtId === "string" ? metadata.productionArtId.toUpperCase() : "";
+  const lighting = typeof metadata.lighting === "string" ? metadata.lighting.toLowerCase() : "";
+  const name = typeof metadata.name === "string" ? metadata.name : "";
+  if (["C06", "B11", "B12", "C13"].includes(pid) || /深海|深水|水下/u.test(name)) return "biolum";
+  if (["B03", "B06", "B10", "B15", "B15A", "B29", "B38", "C02", "C02B", "C03", "O12", "C07", "CG_SANDBAR"].includes(pid)
+    || lighting === "sunset" || lighting === "dusk" || /黄昏|夕阳|日落|傍晚/u.test(name)) return "sunset";
+  if (["B04", "B07", "B16", "B30", "C04C", "C04D", "C08", "C14", "C14B", "C19", "C20", "C21", "O11", "V07"].includes(pid)
+    || lighting === "night" || /夜|月|星空|深夜/u.test(name)) return "night";
+  if (["B17", "B18", "B19", "B25", "B26", "B28", "B31", "B32", "B33", "B37", "B39", "B40", "C15", "C17", "C18", "C22", "C26", "O05", "O06", "O10"].includes(pid)
+    || /帐篷|书房|厨房|餐桌|店|翡翠|布丁|阁楼|窗/u.test(name)) return "warm";
+  if (pid || name) return "sunlit";
+  return "";
+}
+
 function backgroundShot(metadata: JsonObject, resourceId: string): BackgroundShot | null {
   const shot = record(metadata.shot);
   const focus = shot.focus;
@@ -96,6 +111,7 @@ export class WebPresentation implements PresentationAdapter {
   readonly #root: HTMLElement;
   readonly #world: HTMLDivElement;
   readonly #sceneLayers: HTMLDivElement;
+  readonly #ambientFx: HTMLDivElement;
   readonly #mood: HTMLDivElement;
   readonly #background: HTMLImageElement;
   readonly #camera: BackgroundCamera;
@@ -142,6 +158,9 @@ export class WebPresentation implements PresentationAdapter {
     this.#camera = new BackgroundCamera(this.#background);
     this.#actorsLayer = document.createElement("div");
     this.#actorsLayer.className = "actors";
+    this.#ambientFx = document.createElement("div");
+    this.#ambientFx.className = "ambient-fx";
+    this.#ambientFx.setAttribute("aria-hidden", "true");
     this.#mood = document.createElement("div");
     this.#mood.className = "mood-layer";
     const moodDetail = document.createElement("div");
@@ -159,7 +178,7 @@ export class WebPresentation implements PresentationAdapter {
     this.#text.className = "dialogue-text";
     this.#dialogue.append(this.#name, this.#text);
     this.#sceneLayers.append(this.#background, this.#actorsLayer);
-    this.#world.append(this.#sceneLayers, this.#mood, this.#transitionVeil, this.#veil);
+    this.#world.append(this.#sceneLayers, this.#ambientFx, this.#mood, this.#transitionVeil, this.#veil);
     root.replaceChildren(this.#world, this.#dialogue);
     this.#audio = new AudioMixer(resources, content.source.settings, audioAllowed, volumes, readUiSounds(content));
     this.#reading = reading === undefined ? authorReadingPreferences(content.source.settings) : readReadingPreferences(reading);
@@ -331,6 +350,7 @@ export class WebPresentation implements PresentationAdapter {
         enabled: !skipping && !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
         paused,
       });
+      this.#world.dataset.ambient = scene.background ? ambientTheme(metadata) : "";
       const previousMood = this.#world.dataset.mood ?? "";
       const previousMoodFilter = getComputedStyle(this.#sceneLayers).filter;
       const previousMoodOpacity = getComputedStyle(this.#mood).opacity;
@@ -396,7 +416,7 @@ export class WebPresentation implements PresentationAdapter {
         element.style.opacity = "";
         actor.sprite = sprite;
         if (actorMotion) {
-          if (!isNew && (previous.x !== sprite.x || previous.y !== sprite.y || previous.height !== sprite.height)) {
+          if (!isNew && !changedBackground && (previous.x !== sprite.x || previous.y !== sprite.y || previous.height !== sprite.height)) {
             animate(element, [
               { left: `${previous.x}px`, top: `${previous.y}px`, height: `${previous.height}px` },
               { left: `${sprite.x}px`, top: `${sprite.y}px`, height: `${sprite.height}px` },

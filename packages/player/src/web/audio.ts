@@ -251,8 +251,12 @@ export class AudioMixer {
     track.fade?.cancel();
     track.fade = null;
     this.pauseTrack(track);
-    track.element.removeAttribute("src");
-    track.element.load();
+    if (track.kind === "feedback" || !this.#audioAllowed) {
+      try { track.element.currentTime = 0; } catch { /* ignore unseekable track */ }
+    } else {
+      track.element.removeAttribute("src");
+      track.element.load();
+    }
     this.#tracks.delete(track);
     if (this.#choiceTick === track) this.#choiceTick = null;
   }
@@ -308,6 +312,7 @@ export class AudioMixer {
 
   /** Scene and UI one-shots share the same cap and duplicate suppression. */
   private effect(id: string, gain: number, feedback = false): Track | null {
+    if (!this.#audioAllowed) return null;
     const effects = [...this.#tracks].filter(track => track.kind === "effect" || track.kind === "feedback");
     if (effects.some(track => track.id === id && track.element.currentTime < 0.4)) return null;
     if (effects.length >= 4) this.stop(effects[0]!);
